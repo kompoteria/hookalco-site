@@ -2,19 +2,248 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Hookalco</title>
-  <meta name="description" content="Hookalco — a personal hookah and alcohol tracker for iOS.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hookalco — A private journal for hookah &amp; alcohol</title>
+  <meta name="description" content="Hookalco is a small, private iOS journal for hookah and alcohol sessions. No accounts, no analytics — your data stays on your iPhone and iCloud.">
+  <link rel="canonical" href="https://hookalco.com/">
+  <meta name="theme-color" content="#f3ece1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#14100d" media="(prefers-color-scheme: dark)">
+  <meta name="apple-itunes-app" content="app-id=6763804107">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hookalco">
+  <meta property="og:url" content="https://hookalco.com/">
+  <meta property="og:title" content="Hookalco — A private journal for hookah &amp; alcohol">
+  <meta property="og:description" content="A small, deliberate iOS journal for the things you'd rather not announce. No accounts, no analytics.">
+  <meta property="og:image" content="https://hookalco.com/images/og-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Hookalco — a private journal for hookah and alcohol on iOS">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hookalco — A private journal for hookah &amp; alcohol">
+  <meta name="twitter:description" content="A small, deliberate iOS journal for the things you'd rather not announce.">
+  <meta name="twitter:image" content="https://hookalco.com/images/og-card.jpg">
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Hookalco",
+    "operatingSystem": "iOS 17+",
+    "applicationCategory": "LifestyleApplication",
+    "url": "https://hookalco.com/",
+    "downloadUrl": "https://apps.apple.com/app/hookalco/id6763804107",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "description": "A small, private journal for tracking hookah and alcohol sessions. No accounts, no analytics — data stays on your iPhone and iCloud.",
+    "publisher": { "@type": "Person", "name": "Anatolii Kryvishyn", "email": "anatolii.kryvishyn@gmail.com" }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..500;1,9..144,300..500&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-  <main>
-    <h1>Hookalco</h1>
-    <p class="lede">A personal hookah and alcohol tracker for iOS. Two swipes a day. Your data stays on your iPhone and iCloud.</p>
-    <ul class="links">
-      <li><a href="/privacy.html">Privacy policy</a></li>
-      <li><a href="/support.html">Support</a></li>
-    </ul>
-  </main>
+<div class="stage">
+
+  <header class="topbar">
+    <a href="/" class="mark">hookalco<span class="amp">.</span></a>
+    <nav>
+      <a href="#chapters">The app</a>
+      <a href="#faq">Questions</a>
+      <a href="#download">Download</a>
+    </nav>
+    <div class="version">iOS · v1.0</div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="hero-eyebrow">A private journal for iOS</p>
+      <h1 class="hero-title">Track your hookah <em>and</em> drinks<span class="ornament">.</span> Quietly.</h1>
+      <p class="hero-sub">A small, deliberate ledger for the things you'd rather not announce. No accounts, no servers we control. Just you, the day, and the flavor you'll want to remember.</p>
+
+      <div class="hero-cta">
+        <a href="https://apps.apple.com/ua/app/hookalco/id6763804107" class="appstore" aria-label="Download on the App Store">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M17.05 12.04c-.03-3.02 2.47-4.47 2.58-4.55-1.41-2.06-3.6-2.34-4.38-2.37-1.86-.19-3.63 1.1-4.58 1.1-.95 0-2.4-1.07-3.95-1.04-2.03.03-3.91 1.18-4.95 3-2.11 3.66-.54 9.06 1.51 12.03 1 1.45 2.19 3.08 3.74 3.02 1.5-.06 2.07-.97 3.88-.97 1.81 0 2.32.97 3.91.94 1.61-.03 2.63-1.48 3.61-2.94 1.14-1.69 1.61-3.32 1.64-3.41-.04-.01-3.13-1.2-3.16-4.76zM14.69 3.5c.83-1 1.39-2.39 1.24-3.78-1.2.05-2.65.8-3.5 1.79-.77.88-1.45 2.29-1.27 3.65 1.34.1 2.71-.68 3.53-1.66z"/>
+          </svg>
+          <span>
+            <span class="as-small">Download on the</span>
+            <span class="as-big">App Store</span>
+          </span>
+        </a>
+        <div class="hero-meta">
+          Free · No&nbsp;account<br>
+          <b>iPhone &amp; iCloud&nbsp;only</b>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-phone-wrap">
+      <div class="glow"></div>
+      <div class="smoke" aria-hidden="true">
+        <div class="puff"></div>
+        <div class="puff"></div>
+        <div class="puff"></div>
+      </div>
+      <div class="hero-phone">
+        <img src="/images/02-home.jpg" alt="Hookalco home screen — Hookah and Alcohol panels with days-clean counter">
+      </div>
+    </div>
+  </section>
+
+  <section class="pitch">
+    <div class="ornament-rule">
+      <span class="line"></span>
+      <span class="glyph">❦</span>
+      <span class="line"></span>
+    </div>
+    <p>
+      A coal cools, a glass empties, the night ends. Tomorrow you'll wonder
+      <em>which flavor</em> it was, and how long it's been since the last one. Hookalco
+      remembers, so you don't have to keep score in your head.
+    </p>
+    <p class="by">Made for the quiet hour · Not a productivity app</p>
+  </section>
+
+  <div id="chapters">
+
+    <section class="chapter">
+      <div class="chapter-copy">
+        <div class="chapter-num">Chapter <span>I</span></div>
+        <h2>One swipe, <em>one log.</em></h2>
+        <p class="lede">Open the app. Two halves of the day — one for hookah, one for what's in the glass. Tap the one that happened.</p>
+        <p class="body">No forms, no streak guilt, no notifications nagging you. The home screen is a question and an answer. If nothing happened today, nothing needs to be tapped.</p>
+      </div>
+      <div class="chapter-phone">
+        <div class="device-wrap">
+          <div class="device">
+            <img src="/images/02-home.jpg" alt="Home screen showing Hookah and Alcohol panels with days-clean count">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter">
+      <div class="chapter-copy">
+        <div class="chapter-num">Chapter <span>II</span></div>
+        <h2>Remember the <em>flavor</em>, not the math.</h2>
+        <p class="lede">Type it, tap a suggestion, or pick from the last few you loved. The app keeps a private library of every blend and bottle you've ever logged.</p>
+        <p class="body">When someone asks what that mango thing was, you'll know. Hookalco quietly builds a vocabulary for your evenings.</p>
+      </div>
+      <div class="chapter-phone">
+        <div class="device-wrap">
+          <div class="device">
+            <img src="/images/03-logsheet.jpg" alt="Log sheet picking a flavor from suggestions and your library">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter">
+      <div class="chapter-copy">
+        <div class="chapter-num">Chapter <span>III</span></div>
+        <h2>A year, <em>at a glance.</em></h2>
+        <p class="lede">A calendar coloured in the warmth of a low lamp — rose for hookah, amber for a drink, paper for a clean day.</p>
+        <p class="body">Look at the month and see the rhythm of your own habits. No graphs, no scores, no judgment. A page in a journal, not a dashboard.</p>
+      </div>
+      <div class="chapter-phone">
+        <div class="device-wrap">
+          <div class="device">
+            <img src="/images/04-calendar.jpg" alt="Calendar with rose, amber, and paper-coloured day cells">
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <section class="interlude">
+    <div class="inner">
+      <p class="label">On privacy</p>
+      <h3>It stays on your <em>devices.</em></h3>
+      <p>No accounts. No sign-in. No analytics, no advertising identifier, no third-party SDKs whispering about you in the background. Your library lives in a local database on your iPhone and — if you choose — syncs to your other Apple devices through Apple's private CloudKit. There is no server we control. Nothing for anyone else to see.</p>
+      <p style="margin-top:18px;"><a href="/privacy.html">Read the full privacy policy →</a></p>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="faq-head">
+      <p class="label">A few small questions</p>
+      <h2>Asked &amp; <em>answered</em></h2>
+    </div>
+    <dl>
+      <dt>Is there a cloud sync, an account, anything like that?</dt>
+      <dd>No account. No server we run. Your logs live in a private database on your iPhone, and Apple's CloudKit can sync them to your other Apple devices under your own iCloud — we never see them.</dd>
+
+      <dt>Why hookah <em>and</em> alcohol in one app?</dt>
+      <dd>Because for a lot of people they share the same evenings. Tracking them side by side — without separate apps and separate moods — turned out to feel honest, in a way the spreadsheet alternative never did.</dd>
+
+      <dt>Will it shame me into stopping?</dt>
+      <dd>No. There are no streak guilt-trips, no nagging notifications, no bright red warnings. The calendar simply shows you the colour of your week. What you do with that is your business.</dd>
+
+      <dt>Is it free? Are there ads?</dt>
+      <dd>Free, no ads, no in-app purchases pestering you. If a paid feature ever lands, it'll be a small one-time tip, not a subscription.</dd>
+    </dl>
+  </section>
+
+  <section class="download" id="download">
+    <p class="ornament-glyph">❦</p>
+    <h2>Begin your <em>private ledger</em>.</h2>
+    <p class="sub">Free on the App Store.</p>
+    <a href="https://apps.apple.com/ua/app/hookalco/id6763804107" class="appstore" aria-label="Download on the App Store">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M17.05 12.04c-.03-3.02 2.47-4.47 2.58-4.55-1.41-2.06-3.6-2.34-4.38-2.37-1.86-.19-3.63 1.1-4.58 1.1-.95 0-2.4-1.07-3.95-1.04-2.03.03-3.91 1.18-4.95 3-2.11 3.66-.54 9.06 1.51 12.03 1 1.45 2.19 3.08 3.74 3.02 1.5-.06 2.07-.97 3.88-.97 1.81 0 2.32.97 3.91.94 1.61-.03 2.63-1.48 3.61-2.94 1.14-1.69 1.61-3.32 1.64-3.41-.04-.01-3.13-1.2-3.16-4.76zM14.69 3.5c.83-1 1.39-2.39 1.24-3.78-1.2.05-2.65.8-3.5 1.79-.77.88-1.45 2.29-1.27 3.65 1.34.1 2.71-.68 3.53-1.66z"/>
+      </svg>
+      <span>
+        <span class="as-small">Download on the</span>
+        <span class="as-big">App Store</span>
+      </span>
+    </a>
+  </section>
+
+  <footer>
+    <div class="colophon">
+      <div class="imprint">
+        <a href="/" class="mark">hookalco<span class="amp">.</span></a>
+        <p>A small private journal for the evenings you'd rather keep to yourself.</p>
+      </div>
+      <div>
+        <h4>The app</h4>
+        <ul>
+          <li><a href="#chapters">Features</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#download">Download</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Quiet things</h4>
+        <ul>
+          <li><a href="/privacy.html">Privacy</a></li>
+          <li><a href="/support.html">Support</a></li>
+          <li><a href="#faq">No analytics</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Write</h4>
+        <ul>
+          <li><a href="mailto:anatolii.kryvishyn@gmail.com">anatolii.kryvishyn@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-rule"></div>
+    <div class="fineprint">
+      <span>© MMXXVI · Hookalco</span>
+      <span class="ornament">❦</span>
+      <span>Made in private</span>
+    </div>
+  </footer>
+
+</div>
 </body>
 </html>
